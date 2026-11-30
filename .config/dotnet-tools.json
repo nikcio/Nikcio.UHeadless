@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "strawberryshake.tools": {
-      "version": "16.7.5",
+      "version": "16.7.7",
       "commands": [
         "dotnet-graphql"
       ]
