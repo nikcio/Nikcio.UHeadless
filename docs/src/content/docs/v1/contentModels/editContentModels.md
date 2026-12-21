@@ -30,6 +30,7 @@ It's here also possible to create custom queries and supply a custom property mo
 **Note:** The property model is used for all properties and will therefore be used on all properties.
 
 Then add a profile for Automapper:
+
 ```csharp
 public class CustomProfile : Profile
 {
@@ -42,7 +43,6 @@ public class CustomProfile : Profile
     }
 }
 ```
-
 
 Lastly to make the new content model work we need to tell UHeadless to use our queries instead of the defaults like so:
 

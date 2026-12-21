@@ -433,6 +433,7 @@ fragment unsupportedEditor on PropertyValue {
 In the case you have Conflicting property names on your properties you may need to use aliases to fetch the data you need.
 
 Example:
+
 ```graphql
 query {
 	contentAtRoot {

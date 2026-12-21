@@ -1,6 +1,6 @@
 using Examine.Lucene;
 using Microsoft.Extensions.Options;
-using Umbraco.Cms.Infrastructure.Examine;
+using Umbraco.Cms.Search.Provider.Examine.Lucene;
 
 namespace Nikcio.UHeadless.IntegrationTests.TestProject;
 

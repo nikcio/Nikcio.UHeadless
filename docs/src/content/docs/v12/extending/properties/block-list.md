@@ -95,7 +95,6 @@ There are two methods available to register the model in the UHeadless options:
 | AddAliasMapping  | Adds a mapping of a type to a content type alias and property type alias. |
 | AddEditorMapping | Adds a mapping of a type to an editor alias.                              |
 
-
 ## Resolver context extensions
 
 The `IResolverContext` contains the following extensions that can be used to get information about the current query:

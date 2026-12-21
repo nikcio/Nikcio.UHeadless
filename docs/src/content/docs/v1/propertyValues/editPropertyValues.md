@@ -5,6 +5,7 @@ title: How to edit your property values
 In this example, we will create a property value for the user picker.
 
 Create a model for the property value that inherits from `PropertyValueBaseGraphType` or any of the other base models.
+
 ```csharp
 using Nikcio.UHeadless.UmbracoContent.Properties.Bases.Models;
 using Nikcio.UHeadless.UmbracoContent.Properties.EditorsValues.Default.Commands;
@@ -34,6 +35,7 @@ namespace CustomPropertyMappings
 ```
 
 Then you just add it to the custom property mappings:
+
 ```csharp
 services.AddUmbraco(_env, _config)
     .AddBackOffice()

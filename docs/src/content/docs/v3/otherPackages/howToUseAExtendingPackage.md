@@ -6,6 +6,7 @@ description: Learn how to use an extending package in Nikcio.UHeadless.
 ## Install the package from Nuget
 
 First step is to install the package from Nuget. This can be done by:
+
 ```
 dotnet add NAME_OF_PACKAGE
 ```

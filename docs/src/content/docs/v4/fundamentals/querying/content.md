@@ -183,6 +183,7 @@ Parameters:
 - **routeMode**: Modes for requesting by
 
 route.
+
 - **segment**: The property variation segment.
 - **fallback**: The property value fallback strategy.
 
