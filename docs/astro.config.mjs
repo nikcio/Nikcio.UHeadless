@@ -69,7 +69,7 @@ export default defineConfig({
 					label: "Welcome",
 					items: [
 						{ label: "Overview", link: "/overview/" },
-						{ label: "Version 12", link: "/v12/start/" },
+						{ label: "Version 13", link: "/v13/start/" },
 					],
 				},
 				{
@@ -77,25 +77,25 @@ export default defineConfig({
 					items: [
 						{
 							label: "Getting started",
-							link: "v12/fundamentals/getting-started/",
+							link: "v13/fundamentals/getting-started/",
 						},
-						{ label: "Security", link: "v12/fundamentals/security/" },
+						{ label: "Security", link: "v13/fundamentals/security/" },
 						{
 							label: "Querying",
 							collapsed: true,
 							items: [
 								{
 									label: "Content",
-									link: "v12/fundamentals/querying/content/",
+									link: "v13/fundamentals/querying/content/",
 								},
-								{ label: "Media", link: "v12/fundamentals/querying/media/" },
+								{ label: "Media", link: "v13/fundamentals/querying/media/" },
 								{
 									label: "Members",
-									link: "v12/fundamentals/querying/members/",
+									link: "v13/fundamentals/querying/members/",
 								},
 								{
 									label: "Properties",
-									link: "v12/fundamentals/querying/properties/",
+									link: "v13/fundamentals/querying/properties/",
 								},
 							],
 						},
@@ -104,32 +104,32 @@ export default defineConfig({
 				{
 					label: "Extending",
 					items: [
-						{ label: "Content", link: "v12/extending/content/" },
-						{ label: "Media", link: "v12/extending/media/" },
-						{ label: "Member", link: "v12/extending/member/" },
+						{ label: "Content", link: "v13/extending/content/" },
+						{ label: "Media", link: "v13/extending/media/" },
+						{ label: "Member", link: "v13/extending/member/" },
 						{
 							label: "Properties",
 							collapsed: true,
 							items: [
 								{
 									label: "Overview",
-									link: "v12/extending/properties/overview/",
+									link: "v13/extending/properties/overview/",
 								},
 								{
 									label: "Rich text",
-									link: "v12/extending/properties/rich-text/",
+									link: "v13/extending/properties/rich-text/",
 								},
 								{
 									label: "Media picker",
-									link: "v12/extending/properties/media-picker/",
+									link: "v13/extending/properties/media-picker/",
 								},
 								{
 									label: "Block list",
-									link: "v12/extending/properties/block-list/",
+									link: "v13/extending/properties/block-list/",
 								},
 								{
 									label: "Custom editor",
-									link: "v12/extending/properties/custom-editor/",
+									link: "v13/extending/properties/custom-editor/",
 								},
 							],
 						},
@@ -138,21 +138,108 @@ export default defineConfig({
 				{
 					label: "Reference",
 					items: [
-						{ label: "Options", link: "v12/reference/options/" },
+						{ label: "Options", link: "v13/reference/options/" },
 						{
 							label: "Endpoint options",
-							link: "v12/reference/endpoint-options/",
+							link: "v13/reference/endpoint-options/",
 						},
-						{ label: "Content", link: "v12/reference/content/" },
-						{ label: "Media", link: "v12/reference/media/" },
-						{ label: "Member", link: "v12/reference/member/" },
-						{ label: "Member", link: "v12/reference/properties/" },
+						{ label: "Content", link: "v13/reference/content/" },
+						{ label: "Media", link: "v13/reference/media/" },
+						{ label: "Member", link: "v13/reference/member/" },
+						{ label: "Member", link: "v13/reference/properties/" },
 					],
 				},
 				{
 					label: "Older versions",
 					collapsed: true,
 					items: [
+						{
+							label: "Version 12",
+							collapsed: true,
+							items: [
+								{ label: "Overview", link: "/v12/start/" },
+								{
+									label: "Fundamentals",
+									items: [
+										{
+											label: "Getting started",
+											link: "v12/fundamentals/getting-started/",
+										},
+										{ label: "Security", link: "v12/fundamentals/security/" },
+										{
+											label: "Querying",
+											collapsed: true,
+											items: [
+												{
+													label: "Content",
+													link: "v12/fundamentals/querying/content/",
+												},
+												{
+													label: "Media",
+													link: "v12/fundamentals/querying/media/",
+												},
+												{
+													label: "Members",
+													link: "v12/fundamentals/querying/members/",
+												},
+												{
+													label: "Properties",
+													link: "v12/fundamentals/querying/properties/",
+												},
+											],
+										},
+									],
+								},
+								{
+									label: "Extending",
+									items: [
+										{ label: "Content", link: "v12/extending/content/" },
+										{ label: "Media", link: "v12/extending/media/" },
+										{ label: "Member", link: "v12/extending/member/" },
+										{
+											label: "Properties",
+											collapsed: true,
+											items: [
+												{
+													label: "Overview",
+													link: "v12/extending/properties/overview/",
+												},
+												{
+													label: "Rich text",
+													link: "v12/extending/properties/rich-text/",
+												},
+												{
+													label: "Media picker",
+													link: "v12/extending/properties/media-picker/",
+												},
+												{
+													label: "Block list",
+													link: "v12/extending/properties/block-list/",
+												},
+												{
+													label: "Custom editor",
+													link: "v12/extending/properties/custom-editor/",
+												},
+											],
+										},
+									],
+								},
+								{
+									label: "Reference",
+									items: [
+										{ label: "Options", link: "v12/reference/options/" },
+										{
+											label: "Endpoint options",
+											link: "v12/reference/endpoint-options/",
+										},
+										{ label: "Content", link: "v12/reference/content/" },
+										{ label: "Media", link: "v12/reference/media/" },
+										{ label: "Member", link: "v12/reference/member/" },
+										{ label: "Member", link: "v12/reference/properties/" },
+									],
+								},
+							],
+						},
 						{
 							label: "Version 11",
 							collapsed: true,

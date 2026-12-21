@@ -574,7 +574,7 @@
               "__typename": "DefaultProperty"
             },
             "decimalCulture": {
-              "value": 56,
+              "value": 56.0,
               "model": "DefaultProperty",
               "__typename": "DefaultProperty"
             },
@@ -1200,7 +1200,7 @@
               "__typename": "DefaultProperty"
             },
             "decimalCulture": {
-              "value": 56,
+              "value": 56.0,
               "model": "DefaultProperty",
               "__typename": "DefaultProperty"
             },

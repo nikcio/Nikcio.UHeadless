@@ -47,6 +47,8 @@ public sealed class Program
 
                 options.AddEditorMapping<BlockList>(Constants.PropertyEditors.Aliases.BlockList);
                 options.AddEditorMapping<MediaPicker>(Constants.PropertyEditors.Aliases.MediaPicker3);
+                options.AddEditorMapping<MediaPicker>(Constants.PropertyEditors.Aliases.SingleMediaPicker);
+                options.AddEditorMapping<MediaPicker>(Constants.PropertyEditors.Aliases.MultipleMediaPicker);
                 options.AddEditorMapping<RichText>(Constants.PropertyEditors.Aliases.RichText);
 
                 // Default queries

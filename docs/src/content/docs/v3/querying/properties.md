@@ -57,6 +57,7 @@ See [this issue](https://github.com/nikcio/Nikcio.UHeadless/issues/75)
 In the case you have Conflicting property names on your properties you may need to use aliases to fetch the data you need.
 
 Example:
+
 ```graphql
 query {
 	contentAtRoot(preview: true) {

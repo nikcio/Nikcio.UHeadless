@@ -63,6 +63,7 @@ Now you can query your editor and your value should now be presented
 
 All property values support dependency injection which means you can inject any service you need into the constructor to create properties.
 For example:
+
 ```csharp
 public class CustomPropertyValue : PropertyValue {
 

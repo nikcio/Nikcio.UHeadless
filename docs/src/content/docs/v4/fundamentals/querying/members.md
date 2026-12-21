@@ -94,6 +94,7 @@ _Explore the most up-to-date information when the query is registered in your ap
 Finds members by display name.
 
 Parameters:
+
 - **displayName**: The display name (may be partial).
 - **pageIndex**: The page index.
 - **pageSize**: The page size.
@@ -104,6 +105,7 @@ Parameters:
 Finds members by email.
 
 Parameters:
+
 - **email**: The email (may be partial).
 - **pageIndex**: The page index.
 - **pageSize**: The page size.
@@ -114,6 +116,7 @@ Parameters:
 Finds members by role.
 
 Parameters:
+
 - **roleName**: The role name.
 - **usernameToMatch**: The username to match.
 - **matchType**: Determines how to match a string property value.
@@ -123,6 +126,7 @@ Parameters:
 Finds members by username.
 
 Parameters:
+
 - **username**: The username (may be partial).
 - **pageIndex**: The page index.
 - **pageSize**: The page size.
@@ -133,6 +137,7 @@ Parameters:
 Gets a member by email.
 
 Parameters:
+
 - **email**: The email to fetch.
 
 ### MemberById
@@ -140,6 +145,7 @@ Parameters:
 Gets a member by ID.
 
 Parameters:
+
 - **id**: The ID to fetch.
 
 ### MemberByKey
@@ -147,6 +153,7 @@ Parameters:
 Gets a member by key.
 
 Parameters:
+
 - **key**: The key to fetch.
 
 ### MemberByUsername
@@ -154,6 +161,7 @@ Parameters:
 Gets a member by username.
 
 Parameters:
+
 - **username**: The username to fetch.
 
 ### MembersAll
@@ -161,6 +169,7 @@ Parameters:
 Gets all members by filter and/or page index.
 
 Parameters:
+
 - **pageIndex**: The current page index.
 - **pageSize**: The page size.
 - **orderBy**: The field to order by.
@@ -173,6 +182,7 @@ Parameters:
 Gets members by ID.
 
 Parameters:
+
 - **ids**: The IDs to fetch.
 
 ## Next steps

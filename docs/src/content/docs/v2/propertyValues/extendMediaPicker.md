@@ -23,6 +23,7 @@ public class CustomMediaPicker : BasicMediaPicker {
 Here we are creating a custom media picker value and adding the property `MyCustomProperty`.
 
 On some models, you can customize the models at different levels. For example, the Picker values allow you to specify the item model used by the picker model.
+
 ```csharp
 using Nikcio.UHeadless.Reflection.Factories;
 using Nikcio.UHeadless.UmbracoElements.Properties.Commands;
@@ -81,6 +82,7 @@ If no basic is found the `BasicPropertyValue` is used instead.
 
 All property values support dependency injection which means you can inject any service you need into the constructor to create properties.
 For example:
+
 ```csharp
 using Nikcio.UHeadless.Reflection.Factories;
 using Nikcio.UHeadless.UmbracoElements.Properties.Commands;

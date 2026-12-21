@@ -23,7 +23,6 @@ public class CustomBlockListModel : BasicBlockListModel<BasicBlockListItem<Basic
 }
 ```
 
-
 Here we are creating a custom block list model value and adding the property `MyCustomProperty`. We also reuse the `BasicBlockListItem` and `BasicProperty` model. These can also be overridden with custom classes and used in this model. (Note: If you make a custom `BasicBlockListItem` or `BasicProperty` these models can be used directly in the `CustomBlockListModel` without being registered elsewhere.)
 
 ## Register the model
@@ -68,6 +67,7 @@ If no basic is found the `BasicPropertyValue` is used instead.
 
 All property values support dependency injection which means you can inject any service you need into the constructor to create properties.
 For example:
+
 ```csharp
 public class CustomBlockListModel : BasicBlockListModel<BasicBlockListItem<BasicProperty>> {
 

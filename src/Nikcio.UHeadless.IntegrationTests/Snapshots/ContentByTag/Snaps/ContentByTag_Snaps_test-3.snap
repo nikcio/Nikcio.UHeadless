@@ -1522,7 +1522,7 @@
               "__typename": "DefaultProperty"
             },
             "decimalCulture": {
-              "value": 90887,
+              "value": 90887.0,
               "model": "DefaultProperty",
               "__typename": "DefaultProperty"
             },

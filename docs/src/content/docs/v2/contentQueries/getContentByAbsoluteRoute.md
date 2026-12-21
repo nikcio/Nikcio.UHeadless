@@ -16,6 +16,7 @@ The `route` parameter is the path of the page you're trying to get. For example 
 The `baseUrl` parameter is the base url of your site. This is the same as the domain set in Umbraco under `Culture and hostnames`
 
 Examples:
+
 ```
 https://localhost:4000
 ```
@@ -28,7 +29,6 @@ https://localhost:4000/en
 https://mysite.com
 ```
 
-
 ### Culture
 
 This is the culture used for fetching your properties. This is only relevant if you use variants.
@@ -38,7 +38,6 @@ This is the culture used for fetching your properties. This is only relevant if 
 Should the query include unpublished items.
 
 This only works if you hit the caching layer. See RouteMode below for more information.
-
 
 ### Route mode
 
@@ -67,7 +66,6 @@ CACHE_OR_ROUTING
 ```
 Cache or routing will first use the content cache to find content and then use routing. This will only find redirects if no content is found in the content cache
 
-
 ## Redirect information
 
 The redirect information can be accessed from the new `Redirect` property on the `BasicContent` model. If you have a custom model that doesn't inherit from `BasicContent` see below.
@@ -91,6 +89,7 @@ The redirects information will be the only information returned if a redirect is
 Add a property with the name `Redirect` and give the type of the property a model that inherits from `ContentRedirect`.
 
 Example:
+
 ```csharp
 [GraphQLDescription("Gets the redirect information.")]
 public BasicContentRedirect? Redirect { get; set; }

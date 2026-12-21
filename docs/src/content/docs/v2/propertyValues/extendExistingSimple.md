@@ -64,6 +64,7 @@ If no basic is found the `BasicPropertyValue` is used instead.
 
 All property values support dependency injection which means you can inject any service you need into the constructor to create properties.
 For example:
+
 ```csharp
 public class CustomRichText : BasicRichText {
 

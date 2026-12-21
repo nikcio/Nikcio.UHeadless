@@ -1,0 +1,24 @@
+<Project>
+  <!--
+    Work around packages that ship a .NET 11 static web assets JSON manifest without
+    endpoints for every asset (for example Umbraco.Cms.StaticAssets 19.0.0).
+    The SDK only generates missing endpoints before reading package manifests, so
+    generate endpoints for any assets that still don't have one after reading them.
+  -->
+  <Target Name="_GenerateMissingStaticWebAssetEndpoints" AfterTargets="ReadPackageStaticWebAssetManifests">
+    <ItemGroup>
+      <_MissingEndpointStaticWebAssets Include="@(StaticWebAsset)" Exclude="@(StaticWebAssetEndpoint->'%(AssetFile)')" />
+    </ItemGroup>
+
+    <DefineStaticWebAssetEndpoints
+      CandidateAssets="@(_MissingEndpointStaticWebAssets)"
+      ContentTypeMappings="@(StaticWebAssetContentTypeMapping)"
+    >
+      <Output TaskParameter="Endpoints" ItemName="_MissingEndpointStaticWebAssetEndpoints" />
+    </DefineStaticWebAssetEndpoints>
+
+    <ItemGroup>
+      <StaticWebAssetEndpoint Include="@(_MissingEndpointStaticWebAssetEndpoints)" />
+    </ItemGroup>
+  </Target>
+</Project>
